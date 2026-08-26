@@ -1,0 +1,11 @@
+transaction_id,transaction_date,product_id,quantity,unit_price,customer_region
+T001,2025-01-03,P100,2,12.50,North
+T002,2025-01-05,P101,1,35.00,South
+T003,2025-01-08,P102,3,8.00,East
+T004,2025-01-12,P100,1,12.50,West
+T005,2025-01-17,P103,4,5.50,North
+T006,2025-02-02,P101,2,35.00,South
+T007,2025-02-11,P104,1,60.00,East
+T008,2025-02-18,P102,5,8.00,West
+T009,2025-02-25,P103,2,5.50,North
+T010,2025-03-03,P104,1,60.00,South
